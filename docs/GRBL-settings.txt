@@ -1,0 +1,55 @@
+; ---------------------------------------------------------------------------
+; Wainlux JL1 (STM32F103C8T6, 64 KB) - GRBL 1.1f, homing X=0 patch
+; Impostazioni collaudate / known-good settings
+;
+; Nota: dopo il flash la EEPROM torna ai default compilati
+; ($130=150, $131=260, $20=1, $21=1). Rimetti questi valori.
+; After flashing the EEPROM falls back to compiled defaults - re-apply these.
+;
+; Uso: incolla le righe nel terminale, oppure importa il file in LaserGRBL
+;      (Grbl > Grbl Configuration > import).
+; ---------------------------------------------------------------------------
+
+$0=6
+$1=255
+$2=0
+$3=1
+$4=1
+$5=1
+$6=0
+$10=1
+$11=0.010
+$12=0.002
+$13=0
+$20=1
+$21=0
+$22=1
+$23=3
+$24=200.000
+$25=800.000
+$26=25
+$27=2.000
+$30=1000
+$31=0
+$32=1
+$100=80.000
+$101=80.000
+$102=80.000
+$110=1500.000
+$111=1500.000
+$112=5000.000
+$120=500.000
+$121=500.000
+$122=1000.000
+$130=220.000
+$131=290.000
+$132=1.000
+
+; ---------------------------------------------------------------------------
+; Dopo il primo homing, imposta lo zero di lavoro sull'angolo
+; (salvato in EEPROM, sopravvive allo spegnimento):
+;
+;   G10 L20 P1 X0 Y0
+;
+; Verifica:  $#   ->  [G54:0.000,0.000,0.000]
+; ---------------------------------------------------------------------------
