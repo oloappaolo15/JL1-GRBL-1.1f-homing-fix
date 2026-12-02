@@ -45,7 +45,7 @@ CH340 USB-UART. There is **no BOOT0 button**: BOOT0 (pin 44) is pulled to GND by
 **R19 (100 Ω)** and you have to force it to 3.3 V **before** powering up.
 
 ![BOOT0 jumper on the JL1 board](docs/images/boot0-jumper.png)
-
+![BOOT0 jumper on the JL1 board](docs/images/JL1_1.png)
 ### Finding the right pad
 
 - Next to the chip there are two pads belonging to R19. The pad **toward the
